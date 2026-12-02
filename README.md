@@ -142,11 +142,11 @@ Please read CONTRIBUTING.md before submitting changes.
 
 ## DEVELOPER
 
-**SHADOW BISHOPS**
+**SHADOW BISHOPS**[WU MING] Drick-Kamande
 
 Intelligence. Precision. Security.
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/drickkamande-tech
 
 ---
 
